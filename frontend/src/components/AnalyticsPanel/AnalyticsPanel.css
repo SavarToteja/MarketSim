@@ -1,0 +1,59 @@
+.analytics-panel {
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.analytics-panel h3 {
+  margin: 0 0 0.75rem;
+  color: #cdd6f4;
+  font-size: 0.95rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.stat-card {
+  background: #181825;
+  border: 1px solid #313244;
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: #a6adc8;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+}
+
+.stat-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  font-family: monospace;
+  line-height: 1.2;
+}
+
+.stat-note {
+  font-size: 0.7rem;
+  color: #585b70;
+  margin-top: 3px;
+}
+
+.acf-chart {
+  margin-top: 0.5rem;
+}
+
+.acf-title {
+  font-size: 0.78rem;
+  color: #a6adc8;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}

@@ -1,0 +1,69 @@
+.order-book {
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  padding: 1rem;
+  min-width: 200px;
+  font-size: 0.8rem;
+  font-family: monospace;
+}
+
+.order-book h3 {
+  margin: 0 0 0.5rem;
+  color: #cdd6f4;
+  font-size: 0.95rem;
+  font-family: sans-serif;
+}
+
+.ob-meta {
+  display: flex;
+  gap: 1rem;
+  color: #a6adc8;
+  margin-bottom: 0.5rem;
+  font-family: sans-serif;
+  font-size: 0.78rem;
+}
+
+.ob-meta b {
+  color: #cdd6f4;
+}
+
+.ob-header {
+  display: flex;
+  justify-content: space-between;
+  color: #585b70;
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  padding: 0 0 4px;
+}
+
+.ob-row {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  padding: 1px 0;
+  line-height: 1.4;
+}
+
+.ob-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  opacity: 0.15;
+  transition: width 0.2s;
+}
+
+.ask-bar { background: #f38ba8; }
+.bid-bar { background: #a6e3a1; }
+
+.ob-price { position: relative; z-index: 1; }
+.ob-qty { position: relative; z-index: 1; color: #a6adc8; }
+
+.ask-price { color: #f38ba8; }
+.bid-price { color: #a6e3a1; }
+
+.ob-mid-line {
+  border-top: 1px dashed #45475a;
+  margin: 3px 0;
+}

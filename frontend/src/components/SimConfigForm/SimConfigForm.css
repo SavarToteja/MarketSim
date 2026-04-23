@@ -1,0 +1,79 @@
+.sim-config-form {
+  background: #1e1e2e;
+  border: 1px solid #313244;
+  border-radius: 8px;
+  padding: 1.5rem;
+  max-width: 700px;
+}
+
+.sim-config-form h2 {
+  margin: 0 0 1rem;
+  color: #cdd6f4;
+  font-size: 1.1rem;
+}
+
+.sim-config-form h3 {
+  margin: 1rem 0 0.5rem;
+  color: #a6adc8;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 0.75rem;
+}
+
+.agent-grid {
+  grid-template-columns: repeat(5, 1fr);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: #a6adc8;
+  text-transform: capitalize;
+}
+
+input[type="number"],
+input[type="text"] {
+  background: #313244;
+  border: 1px solid #45475a;
+  border-radius: 4px;
+  color: #cdd6f4;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.85rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+input:focus {
+  outline: none;
+  border-color: #89b4fa;
+}
+
+.run-btn {
+  margin-top: 1.25rem;
+  background: #89b4fa;
+  color: #1e1e2e;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.run-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.run-btn:hover:not(:disabled) {
+  opacity: 0.85;
+}
